@@ -7,6 +7,10 @@
 ```C#
 string[] fraudulentOrderIDs = new string[3];
 
+// c# 12 引入的“集合表达式" 语法
+string[] fraudulentOrderIDs = [ "A123", "B456", "C789" ];
+
+// 旧语法
 string[] fraudulentOrderIDs = { "A123", "B456", "C789" };
 ```
 

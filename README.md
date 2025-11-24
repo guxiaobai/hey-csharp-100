@@ -6,4 +6,8 @@
 
 
 
-<https://codeup.aliyun.com/60d0500b2ac1c96adb473625/guxiaobai/learn-tech-100/tree/main/207-dotnet>
+* <https://learn.microsoft.com/zh-cn/training/paths/get-started-c-sharp-part-1/>
+
+* <https://codeup.aliyun.com/60d0500b2ac1c96adb473625/guxiaobai/learn-tech-100/tree/main/207-dotnet>
+
+* [C# 代码编辑器](https://microsoftlearning.github.io/c-sharp-minor/)
